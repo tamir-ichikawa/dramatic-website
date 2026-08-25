@@ -17,8 +17,8 @@ export default function Home() {
       <MotionLayer />
       <header className="site-header">
         <a className="brand" href="#top" aria-label="dramatic ホーム"><span className="brand-mark">d.</span><span>dramatic</span></a>
-        <nav aria-label="メインナビゲーション"><a href="#services">SERVICE</a><a href="#price">PRICE</a><a href="#works">WORKS</a><a href="#about">ABOUT</a></nav>
-        <a className="contact-link" href="#contact">CONTACT <Arrow /></a>
+        <nav aria-label="メインナビゲーション"><a className="menu-link" data-label="SERVICE" href="#services"><span className="menu-label">SERVICE</span></a><a className="menu-link" data-label="PRICE" href="#price"><span className="menu-label">PRICE</span></a><a className="menu-link" data-label="WORKS" href="#works"><span className="menu-label">WORKS</span></a><a className="menu-link" data-label="ABOUT" href="#about"><span className="menu-label">ABOUT</span></a></nav>
+        <a className="contact-link menu-link" data-label="CONTACT" href="#contact"><span className="menu-label">CONTACT</span><span className="contact-arrow"><Arrow /></span></a>
       </header>
 
       <section className="hero" id="top">
