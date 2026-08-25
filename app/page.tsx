@@ -33,7 +33,7 @@ export default function Home() {
       <section className="statement section-pad" id="statement">
         <p className="eyebrow reveal">OUR PHILOSOPHY</p>
         <div className="statement-grid reveal"><h2>伝えるだけで終わらない。<br />心を動かす<br />クリエイティブを。</h2><div className="statement-copy"><p>誰に、何を、どう届けるか。私たちは戦略から撮影、編集、運用までをひとつにつなぎ、ブランドに眠る物語を引き出します。</p><p>数字の先にいる人の心へ。派手さではなく、本質で選ばれるコミュニケーションをつくります。</p></div></div>
-        <figure className="statement-visual reveal"><img src="/images/philosophy-storyboard.jpg" alt="ストーリーボードを囲み、映像の構成を考える制作風景" loading="lazy" /><figcaption><span>STRATEGY × CRAFT</span><span>物語の設計から、最後の一秒まで。</span></figcaption></figure>
+        <figure className="statement-visual reveal"><img src="/images/philosophy-film-editing-v2.jpg" alt="ライトテーブルで35mmフィルムを切り貼りする編集風景" loading="lazy" /><figcaption><span>STRATEGY × CRAFT</span><span>物語の設計から、最後の一秒まで。</span></figcaption></figure>
       </section>
 
       <section className="services section-pad" id="services">
