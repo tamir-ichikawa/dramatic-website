@@ -1,4 +1,4 @@
-import { mkdir, rm, writeFile, copyFile, readdir } from "node:fs/promises";
+import { mkdir, rm, writeFile, copyFile, readdir, cp } from "node:fs/promises";
 import { join } from "node:path";
 
 const origin = process.env.STATIC_SOURCE_ORIGIN || "http://localhost:3010";
@@ -8,6 +8,7 @@ const publicUrl = "https://tamir-ichikawa.github.io/dramatic-website";
 await rm(pagesRoot, { recursive: true, force: true });
 await mkdir(join(pagesRoot, "assets"), { recursive: true });
 await mkdir(join(pagesRoot, "works"), { recursive: true });
+await mkdir(join(pagesRoot, "images"), { recursive: true });
 
 const cssFiles = await readdir("dist/client/_next/static/css");
 const cssFile = cssFiles.find((name) => name.endsWith(".css"));
@@ -15,6 +16,7 @@ if (!cssFile) throw new Error("Built stylesheet was not found.");
 await copyFile(join("dist/client/_next/static/css", cssFile), join(pagesRoot, "assets/site.css"));
 await copyFile("public/favicon.svg", join(pagesRoot, "favicon.svg"));
 await copyFile("public/og.png", join(pagesRoot, "og.png"));
+await cp("public/images", join(pagesRoot, "images"), { recursive: true });
 
 const staticScript = `<script>
 document.querySelectorAll('.reveal').forEach((element) => {
@@ -40,6 +42,7 @@ async function buildPage(route, output, depth) {
     .replace(/<link rel="stylesheet"[^>]*>/i, `<link rel="stylesheet" href="${depth}assets/site.css">`)
     .replaceAll("http://localhost:3000/og.png", `${publicUrl}/og.png`)
     .replaceAll('href="/favicon.svg"', `href="${depth}favicon.svg"`)
+    .replaceAll('src="/images/', `src="${depth}images/`)
     .replaceAll('href="/works"', `href="${depth}works/"`)
     .replaceAll('href="/#', `href="${depth}#`)
     .replaceAll('href="/"', `href="${depth}"`)
