@@ -1,0 +1,40 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 2,
+  "settings": {
+    "appearanceTools": true,
+    "layout": { "contentSize": "920px", "wideSize": "1600px" },
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        { "slug": "ink", "name": "Ink", "color": "#111111" },
+        { "slug": "paper", "name": "Paper", "color": "#f4f2ee" },
+        { "slug": "mist", "name": "Mist", "color": "#ece9e3" },
+        { "slug": "white", "name": "White", "color": "#ffffff" },
+        { "slug": "accent", "name": "Dramatic Yellow", "color": "#ffce1f" }
+      ]
+    },
+    "typography": {
+      "fluid": true,
+      "fontFamilies": [
+        { "slug": "sans", "name": "Sans", "fontFamily": "Arial, 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif" },
+        { "slug": "serif", "name": "Mincho", "fontFamily": "'Yu Mincho', 'Hiragino Mincho ProN', serif" }
+      ],
+      "fontSizes": [
+        { "slug": "small", "name": "Small", "size": "12px" },
+        { "slug": "medium", "name": "Medium", "size": "16px" },
+        { "slug": "large", "name": "Large", "size": "clamp(28px,4vw,64px)" },
+        { "slug": "x-large", "name": "Display", "size": "clamp(48px,8vw,124px)" }
+      ]
+    },
+    "spacing": { "units": ["px", "rem", "vw", "vh", "%"] }
+  },
+  "styles": {
+    "color": { "background": "var:preset|color|paper", "text": "var:preset|color|ink" },
+    "typography": { "fontFamily": "var:preset|font-family|sans" }
+  },
+  "templateParts": [
+    { "name": "header", "title": "Dramatic Header", "area": "header" },
+    { "name": "footer", "title": "Dramatic Footer", "area": "footer" }
+  ]
+}

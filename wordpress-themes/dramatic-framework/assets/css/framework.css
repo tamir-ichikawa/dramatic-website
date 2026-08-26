@@ -1,0 +1,6 @@
+.wp-site-blocks { min-height: 100vh; }
+.framework-main { min-height: 55vh; }
+.framework-header { padding: 24px clamp(20px, 4vw, 72px); border-bottom: 1px solid rgba(17,17,17,.16); }
+.framework-footer { padding: 64px clamp(20px, 6vw, 96px); }
+.framework-post { padding: clamp(80px, 10vw, 150px) clamp(20px, 7vw, 110px); }
+

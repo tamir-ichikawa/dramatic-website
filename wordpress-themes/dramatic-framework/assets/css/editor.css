@@ -1,0 +1,5 @@
+.editor-styles-wrapper { font-family: Arial, "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif; }
+.editor-styles-wrapper .wp-block { max-width: 820px; }
+.editor-styles-wrapper .wp-block[data-align="wide"] { max-width: 1440px; }
+.editor-styles-wrapper .wp-block[data-align="full"] { max-width: none; }
+

@@ -1,0 +1,18 @@
+@charset "UTF-8";
+
+/*
+Theme Name: Dramatic Framework
+Theme URI: https://github.com/tamir-ichikawa/dramatic-website
+Description: ブロックエディターとサイトエディターを前提にした汎用型の親テーマ。ページ、ヘッダー、フッターをWordPress上で編集できます。
+Author: dramatic
+Version: 1.0.0
+Requires at least: 6.4
+Requires PHP: 7.4
+Text Domain: dramatic-framework
+*/
+
+html { scroll-behavior: smooth; }
+body { margin: 0; }
+*, *::before, *::after { box-sizing: border-box; }
+img { max-width: 100%; height: auto; }
+
